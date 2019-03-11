@@ -2,11 +2,13 @@ Welcome to the laystranger wiki!
 
 This is a space to record, elaborate, and enjoy an excellent tabletop RPG setting.
 
-## Characters
+## Player Characters
 
 * Corkus the Low
 * Muhib Fadel
 * Deborah Hairi (sp?)
+* Clean Grekel
+* Katana, the Right Hand of God
 
 ## Systems
 
