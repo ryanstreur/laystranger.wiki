@@ -4,11 +4,20 @@ This is a space to record, elaborate, and enjoy an excellent tabletop RPG settin
 
 ## Player Characters
 
+### Strangers of Kova
+
 * Corkus the Low
 * Muhib Fadel
 * Deborah Hyrie(sp?)
 * Clean Grekel
 * Katana, the Right Hand of God
+
+### Legends of Gorova
+
+* Regina
+* Aethelthryth 
+* Spargo Fellwith
+* Rudy Dillard!
 
 ## Systems
 
