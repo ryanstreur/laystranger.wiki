@@ -1,3 +1,7 @@
+# Gorova
+
+## Regina
+
 # Lay Strangers
 
 ## Corkus the Low
@@ -13,6 +17,3 @@ _coming later_
 
 ### Retirement from Lay Strangers
 Upon retirement from Lay Strangers, Corkus worked as a dockworker on the river until receiving the message from Grekel alluding to the approaching [Glibtar](https://github.com/ryanstreur/laystranger/wiki/Glibtar).  Corkus left with his family, Grekel, [The Regular](https://github.com/ryanstreur/laystranger/wiki/the_regular), and [Karl Jansen](https://github.com/ryanstreur/laystranger/wiki/d'borah_hyrie).  They flee to Sarda and Corkus sets up a stand selling [Gutter Snacks](https://github.com/ryanstreur/laystranger/wiki/gutter_snacks), to middling success.
-
-
-# Non-Player Characters
