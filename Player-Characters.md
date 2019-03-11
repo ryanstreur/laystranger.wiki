@@ -1,4 +1,4 @@
-# Player Characters
+# Lay Strangers
 
 ## Corkus the Low
 > Here's your katana back.  I never wanted it anyway.
