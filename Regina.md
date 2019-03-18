@@ -20,7 +20,7 @@ For weeks afterward she wondered why her father—a man who abhors violence—wo
 
 "Only if you promise not to tell your dad that I mentioned anything."
 
-"..."
+"!!!"
 
 Karl actually wasn't much help.  He told her that those events took place after he'd left the organization, a subject that came with a short silence.  What Karl was able to tell her was the location of an old man who would likely have the answers she wanted.
 
