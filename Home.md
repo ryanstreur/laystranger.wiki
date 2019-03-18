@@ -14,7 +14,7 @@ This is a space to record, elaborate, and enjoy an excellent tabletop RPG settin
 
 ### Legends of Gorova
 
-* Regina
+* [Regina](https://github.com/ryanstreur/laystranger/wiki/Regina)
 * Aethelthryth 
 * Spargo Fellwith
 * Rudy Dillard!
