@@ -5,7 +5,7 @@ This is a space to record, elaborate, and enjoy an excellent tabletop RPG settin
 ## Campaigns
 
 * _Strangers of Kova_ follows the exploits of the [Lay Stranger](https://github.com/ryanstreur/laystranger/wiki/Lay-Stranger) crew through the city of Kova.
-* _Legends of Gorova_ takes place 20 years after the first.
+* _Legends of Gorova_ takes place 20 years after Strangers of Kova, and focuses on a party traveling the continent of Gorova.
 
 
 ## Player Characters
