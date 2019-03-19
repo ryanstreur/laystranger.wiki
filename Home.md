@@ -12,18 +12,20 @@ This is a space to record, elaborate, and enjoy an excellent tabletop RPG settin
 
 ### Strangers of Kova
 
-* Corkus the Low
-* Muhib Fadel
-* [Deborah Hyrie](https://github.com/ryanstreur/laystranger/wiki/Deborah-Hyrie)
 * Clean Grekel
+* Corkus the Low
+* [Deborah Hyrie](https://github.com/ryanstreur/laystranger/wiki/Deborah-Hyrie)
 * Katana, the Right Hand of God
+* Muhib Fadel
+
 
 ### Legends of Gorova
 
-* [Regina](https://github.com/ryanstreur/laystranger/wiki/Regina)
 * Aethelthryth 
-* Spargo Fellwith
+* [Regina](https://github.com/ryanstreur/laystranger/wiki/Regina)
 * Rudy Dillard!
+* Spargo Fellwith
+
 
 ## NPCs of Note
 
