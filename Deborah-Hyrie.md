@@ -1,0 +1,1 @@
+**Deborah Hyrie** was a mild-mannered young elf.  Formerly an account for Rolan Wott, Deborah came to popularity by the name Blondo when he joined the [Lay Stranger](https://github.com/ryanstreur/laystranger/wiki/Lay-Stranger) crew.
