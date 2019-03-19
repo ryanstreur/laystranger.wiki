@@ -2,6 +2,11 @@ Welcome to the laystranger wiki!
 
 This is a space to record, elaborate, and enjoy an excellent tabletop RPG setting.
 
+## Campaigns
+
+* The first campaign followed the exploits of the Lay Stranger crew through the city of Kova.
+* The second campaign took place 20 years after the first, and focuses on a party traveling Gorova.
+
 
 ## Player Characters
 
