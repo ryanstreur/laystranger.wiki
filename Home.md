@@ -14,7 +14,7 @@ This is a space to record, elaborate, and enjoy an excellent tabletop RPG settin
 
 * Corkus the Low
 * Muhib Fadel
-* Deborah Hyrie
+* [Deborah Hyrie](https://github.com/ryanstreur/laystranger/wiki/Deborah-Hyrie)
 * Clean Grekel
 * Katana, the Right Hand of God
 
