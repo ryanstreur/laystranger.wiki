@@ -1,3 +1,7 @@
+Regina is a Sparda-born fighter.
+
+## Origin Story
+
 The Regular is descended from the dragon slayers.  But it's not something he knew until well into his forties and, the way he sees it, it only wrought misery on his household.  In Sarda, after many romantic gestures and finally landing a steady job with no connection to the crime world, he convinced Charlotte to let him back into her life and they did everything they could to sustain normalcy.  They strictly banned their kids from fighting and pretended like life didn't begin before moving to Sarda.  And they especially never mentioned the lineage of the dragon slayer.
 
 Regina, however, was their third and youngest; and the one thing everyone knows about the youngest child is that they get away with all kinds of shit.
