@@ -2,10 +2,6 @@ Welcome to the laystranger wiki!
 
 This is a space to record, elaborate, and enjoy an excellent tabletop RPG setting.
 
-## Campaigns
-
-* Strangers of Kova
-* Legends of Gorova
 
 ## Player Characters
 
