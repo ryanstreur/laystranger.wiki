@@ -25,7 +25,6 @@ I go to our hired hands in the sewers to ask how best I can leave Kova given the
 
 I pull out a knife and Muhib pulls out a gun.  I roll a six and Rich rolls a six.  So he's got his gun pointed at me and my dagger is out.  I cut the seam in the suit, toss the ring on the floor and walk away.
 
-~~~
 
 It's going to take one week before the next caravan leaves to the next city.  I have a lot of money, good connections, and a very fine identification (for Karl Jansen).  The next session is going to happen in one week.  The demon that Muhib released has killed the three leaders of the Imperial Guard and magically changed the faces on the wanted posters to be blank, with the exception of a grinning child in the corner.  Muhib plans to trap a god using his device and Grekel seems to want to blow up the city with it.  "I just hope I'm out of the blast radius," Caz says to the group.
 
