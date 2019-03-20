@@ -29,7 +29,7 @@ This is a space to record, elaborate, and enjoy an excellent tabletop RPG settin
 
 ### NPCs of Note
 
-* Ebo (Fifth Watcher)
+* [Ebo (Fifth Watcher)](https://github.com/ryanstreur/laystranger/wiki/Fifth-Watcher-Ebo)
 * Dr. Lovejoy
 * The Regular
 * Rolan Wott
