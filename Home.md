@@ -34,9 +34,9 @@ This is a space to record, elaborate, and enjoy an excellent tabletop RPG settin
 * Rolan Wott
 * Twig
 
-### Factions
+## Factions
 
-## Kova
+### Kova
 
 * The Broken Oar
 * Church of the Glowing Man
