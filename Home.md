@@ -13,7 +13,7 @@ This is a space to record, elaborate, and enjoy an excellent tabletop RPG settin
 ### Strangers of Kova
 
 * Clean Grekel
-* Corkus the Low
+* [Corkus the Low](https://github.com/ryanstreur/laystranger/wiki/Corkus-The-Low)
 * [Deborah Hyrie](https://github.com/ryanstreur/laystranger/wiki/Deborah-Hyrie)
 * Katana, the Right Hand of God
 * Muhib Fadel
