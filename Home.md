@@ -29,6 +29,7 @@ This is a space to record, elaborate, and enjoy an excellent tabletop RPG settin
 
 ### NPCs of Note
 
+* Ebo (Fifth Watcher)
 * Dr. Lovejoy
 * The Regular
 * Rolan Wott
