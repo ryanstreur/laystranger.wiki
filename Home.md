@@ -27,12 +27,21 @@ This is a space to record, elaborate, and enjoy an excellent tabletop RPG settin
 * Spargo Fellwith
 
 
-## NPCs of Note
+### NPCs of Note
 
 * Dr. Lovejoy
 * The Regular
 * Rolan Wott
 * Twig
+
+### Factions
+
+## Kova
+
+* The Broken Oar
+* Church of the Glowing Man
+* Patchcoat Gang
+* The Right Hand of God
 
 ## Systems
 
