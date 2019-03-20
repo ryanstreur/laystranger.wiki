@@ -1,4 +1,4 @@
-**Deborah Hyrie** was a mild-mannered young elf.  Formerly an account for Rolan Wott, Deborah came to popularity by the name Blondo when he joined the [Lay Stranger](https://github.com/ryanstreur/laystranger/wiki/Lay-Stranger) crew.
+**Deborah Hyrie** was a mild-mannered young elf.  Formerly an accountant for Rolan Wott, Deborah came to popularity by the name Blondo when he joined the [Lay Stranger](https://github.com/ryanstreur/laystranger/wiki/Lay-Stranger) crew.
 
 ## Retirement
 One week before [_The Glibtar_](https://github.com/ryanstreur/laystranger/wiki/Glibtar), Blondo found himself being warned by Silver District Police Sergeant Lauria Helker that Lay Stranger needed to give her a lot of money to deescalate rising tensions between the city and terrorist gangs.  She showed Blondo a wanted poster that the Imperial Guard was printing to be posted all around the city, and the faces on the poster bore a marked resemblance to the members of Lay Stranger.
