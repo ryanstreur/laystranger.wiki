@@ -43,7 +43,7 @@ Fadel was captured after detonating a spirit explosion in the [Dean's](NPCs) off
 ## Lead-up to Glibtar
 Patrons at the [Red House](Factions) claim to have seen Fadel sneak behind a curtain on the night of its fall. Librarians at the College, as well as its reference records, indicate that Fadel was engaged in research on star iron, souls and their containment, and the manufacture of occult devices. A graduate student at the University fitting Fadel's description was admitted into the bowels of their research wing and permitted time with (what was her name? the artificer?)'s journal on the night that the Dean retired. These disconnected facts are likely coincidence, but are recounted here as evidence for the less commonly believed theory of Fadel's activities on Glibtar.
 
-Fadel is [Milo Kessler II's](NPCs) assassin. Fadel and [[Clean Grekel]] are responsible for the creation of [the Right Hand of God (individual)](Katana), who was first sighted as the Arm in the Stacks just before Glibtar.
+Fadel is [Milo Kessler II's](NPCs) assassin. Fadel and [[Clean Grekel]] are responsible for the creation of [the Right Hand of God (individual)](Katana), who was first sighted as the Hand in the Stacks just before Glibtar.
 
 ## Glibtar
 _Main article: [[Glibtar]]_
