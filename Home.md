@@ -30,7 +30,7 @@ This is a space to record, elaborate, and enjoy an excellent tabletop RPG settin
 
 ### Legends of Gorova PCs
 
-* Aethelthryth 
+* Æthelthryth 
 * [Regina](https://github.com/ryanstreur/laystranger/wiki/Regina)
 * [Rudy Dillard!](https://github.com/ryanstreur/laystranger/wiki/Rudy-Dillard)
 * Spargo Fellwith
