@@ -1,3 +1,5 @@
+>"I'm just here to eat some carrots."
+
 Regina is a Sparda-born fighter.
 
 ## Origin Story
