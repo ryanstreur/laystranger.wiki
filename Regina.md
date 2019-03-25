@@ -1,6 +1,6 @@
 >"I'm just here to eat some carrots."
 
-Regina is a Sparda-born fighter.
+Regina is a Sparda-born fighter.  A city girl by nature, the wild continent has toughened her to the point of mercilessness.
 
 ## Origin Story
 
