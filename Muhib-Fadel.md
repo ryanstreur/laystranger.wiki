@@ -33,4 +33,4 @@ Muhib's excommunication from the Church included an immediate termination of his
 # Time with Lay Stranger
 
 ## Before the College
-Muhib was recruited by [[Deborah Hyrie]]
+Muhib was recruited by [[Deborah Hyrie]] for his social deftness and connections with purveyors of stupor. According to recovered letters between the two at the time, Muhib insisted that although life was meaningless, that was no excuse for its termination --- that any activities had to be purely non-violent. During the [dismantling of the Broken Oar](Broken-Oar), Muhib attempted to save an Oarsman's life by trapping her soul in her body through sheer force of will. This early experiment in the occult was an abject failure, but laid the groundwork for his later, more impressive ventures in this field.
