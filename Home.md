@@ -23,7 +23,7 @@ This is a space to record, elaborate, and enjoy an excellent tabletop RPG settin
 
 * Aethelthryth 
 * [Regina](https://github.com/ryanstreur/laystranger/wiki/Regina)
-* Rudy Dillard!
+* [Rudy Dillard!](https://github.com/ryanstreur/laystranger/wiki/Rudy-Dillard)
 * Spargo Fellwith
 
 
