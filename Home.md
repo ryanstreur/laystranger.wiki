@@ -30,10 +30,10 @@ This is a space to record, elaborate, and enjoy an excellent tabletop RPG settin
 
 ### Legends of Gorova PCs
 
-* Æthelthryth 
+* [Æthelthryth](https://github.com/ryanstreur/laystranger/wiki/%C3%86thelthryth)
 * [Regina](https://github.com/ryanstreur/laystranger/wiki/Regina)
 * [Rudy Dillard!](https://github.com/ryanstreur/laystranger/wiki/Rudy-Dillard)
-* Spargo Fellwith
+* [Spargo Fellwith](https://github.com/ryanstreur/laystranger/wiki/Spargo-Fellwith)
 
 
 ### Gorovan NPCs of Note
