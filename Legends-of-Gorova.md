@@ -5,6 +5,6 @@ The gang got together just outside Sarda. Spargo received an ominous letter summ
 # Episode 2: Sabermetrics
 
 
-# Episode 3: Cybil Unrest
+# Episode 3: Sybil Unrest
 
 The gang fake kidnaps Briarhaven's governor's sister and heads for Sarda.
