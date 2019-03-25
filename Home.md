@@ -10,7 +10,7 @@ This is a space to record, elaborate, and enjoy an excellent tabletop RPG settin
 
 ## Characters
 
-### Strangers of Kova
+### Strangers of Kova PCs
 
 * Clean Grekel
 * [Corkus the Low](https://github.com/ryanstreur/laystranger/wiki/Corkus-The-Low)
@@ -18,7 +18,7 @@ This is a space to record, elaborate, and enjoy an excellent tabletop RPG settin
 * Katana, the Right Hand of God
 * Muhib Fadel
 
-### Kova NPCs of Note
+### Kovan NPCs of Note
 
 * [Ebo (Fifth Watcher)](https://github.com/ryanstreur/laystranger/wiki/Fifth-Watcher-Ebo)
 * Jennah
@@ -28,7 +28,7 @@ This is a space to record, elaborate, and enjoy an excellent tabletop RPG settin
 * Twig
 
 
-### Legends of Gorova
+### Legends of Gorova PCs
 
 * Aethelthryth 
 * [Regina](https://github.com/ryanstreur/laystranger/wiki/Regina)
