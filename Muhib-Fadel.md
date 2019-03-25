@@ -6,7 +6,7 @@
 | Muhib Fadel                            |                                                                 |
 | -------------------------------------- | --------------------------------------------------------------- |
 | Born                                   | 5 Oelfin 768                                                    |
-| Died                                   | Unknown / Alive                                                 |
+| Died                                   | Unknown or Alive                                                |
 | Mother                                 | Ashba Fadel                                                     |
 | Father                                 | Rion Fadel                                                      |
 | Family                                 | None                                                            |
@@ -15,7 +15,7 @@
 | Notable Allies                         | The Transgressor, the Red House, the Grey Circle                |
 | Notable Adversaries                    | Kovan and Imperial Law Enforcement, the Cult of the Glowing Man |
 | Accomplishments of Note                | Murder or Imprisonment of Vem, The First God of Beauty          |
-| Current Whereabouts                    | Unknown / Sarda                                                 |
+| Current Whereabouts                    | Unknown or Sarda                                                |
 
 # Before Lay Stranger
 
