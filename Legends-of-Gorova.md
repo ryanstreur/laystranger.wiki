@@ -4,6 +4,7 @@ The gang got together just outside Sarda. Spargo received an ominous letter summ
 
 # Episode 2: Sabermetrics
 
+The gang arrives at Briarhaven to find Saber, the leader of the Fourth Distal Phalanx, has inordinate sway over the governance of the town.
 
 # Episode 3: Sybil Unrest
 
