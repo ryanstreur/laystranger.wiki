@@ -3,7 +3,7 @@
 > -- Muhib, to Bryll, on The Glibtar
 ***
 
-**Muhib Fadel** was a founding member of Lay Stranger, and remained active in the group until (The Glibtar)[The-Glibtar]
+**Muhib Fadel** was a founding member of Lay Stranger, and remained active in the group until [The Glibtar](The-Glibtar)
 
 # Quick Facts
 | Muhib Fadel                            |                                                                 |
