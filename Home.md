@@ -8,7 +8,7 @@ This is a space to record, elaborate, and enjoy an excellent tabletop RPG settin
 * _Legends of Gorova_ takes place 20 years after Strangers of Kova, and focuses on a party traveling the continent of Gorova.
 
 
-## Player Characters
+## Characters
 
 ### Strangers of Kova
 
