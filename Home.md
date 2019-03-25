@@ -16,7 +16,7 @@ This is a space to record, elaborate, and enjoy an excellent tabletop RPG settin
 * [Corkus the Low](https://github.com/ryanstreur/laystranger/wiki/Corkus-The-Low)
 * [Deborah Hyrie](https://github.com/ryanstreur/laystranger/wiki/Deborah-Hyrie)
 * Katana, the Right Hand of God
-* Muhib Fadel
+* [[Muhib Fadel]]
 
 ### Kovan NPCs of Note
 
