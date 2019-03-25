@@ -32,5 +32,10 @@ Muhib's excommunication from the Church included an immediate termination of his
 
 # Time with Lay Stranger
 
-## Before the College
+## Beer Brewing Era
 Muhib was recruited by [[Deborah Hyrie]] for his social deftness and connections with purveyors of stupor. According to recovered letters between the two at the time, Muhib insisted that although life was meaningless, that was no excuse for its termination --- that any activities had to be purely non-violent. During the [dismantling of the Broken Oar](Broken-Oar), Muhib attempted to save an Oarsman's life by trapping her soul in her body through sheer force of will. This early experiment in the occult was an abject failure, but laid the groundwork for his later, more impressive ventures in this field.
+
+Muhib's connections to [Boss Luka](NPCs) proved useful in establishing a regular market for the Stranger's brews. In the [Hunt for Red Wednesday](Grey-Circle), Muhib's knowledge of the arcane and divine ultimately allowed for the containment of the soulsphere powering the abomination. However, his incapability of perceiving risk almost killed the Strangers during their first visit to [[the College]].
+
+## The College
+Muhib was captured after detonating a spirit explosion in the Dean's office, Muhib was taken into the basement and restrained for interrogation by Dr. Corryn. Although several claim to have spoken to Muhib about what happened in that room, accounts differ. All are agreed on the point that Muhib awoke from his trance and neither the anchor nor Corryn did. From this point forward, Muhib was rarely seen in opium dens and instead was more often than not in the College Library researching ancient religions and cults. Additionally, a review of internal Inspector records recovered from the Glibtar fires indicate that murders attributed to the Strangers increase abruptly.
