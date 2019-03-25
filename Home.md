@@ -18,6 +18,15 @@ This is a space to record, elaborate, and enjoy an excellent tabletop RPG settin
 * Katana, the Right Hand of God
 * Muhib Fadel
 
+### Kova NPCs of Note
+
+* [Ebo (Fifth Watcher)](https://github.com/ryanstreur/laystranger/wiki/Fifth-Watcher-Ebo)
+* Jennah
+* Dr. Lovejoy
+* The Regular
+* Rolan Wott
+* Twig
+
 
 ### Legends of Gorova
 
@@ -27,14 +36,10 @@ This is a space to record, elaborate, and enjoy an excellent tabletop RPG settin
 * Spargo Fellwith
 
 
-### NPCs of Note
+### Gorovan NPCs of Note
 
-* [Ebo (Fifth Watcher)](https://github.com/ryanstreur/laystranger/wiki/Fifth-Watcher-Ebo)
-* Jennah
-* Dr. Lovejoy
-* The Regular
-* Rolan Wott
-* Twig
+* Saber
+* Sybil
 
 ## Factions
 
