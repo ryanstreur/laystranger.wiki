@@ -2,6 +2,9 @@
 > 
 > -- Muhib, to Bryll, on The Glibtar
 ***
+
+**Muhib Fadel** was a founding member of Lay Stranger, and remained active in the group until (The Glibtar)[The-Glibtar]
+
 # Quick Facts
 | Muhib Fadel                            |                                                                 |
 | -------------------------------------- | --------------------------------------------------------------- |
@@ -20,7 +23,7 @@
 # Before Lay Stranger
 
 ## Early Life
-**Muhib Fadel** was born to Ashba and Rion Fadel 768 years after the Dragon's rampage. The Fadels shared a shabby apartment in [[The Stain]] with four other families. From an early age, Fadel showed an unwillingness to bow to authority, instead preferring to use his quick wit and occasional displays of violence to get what he wanted. Without attending seminary school, Fadel talked his way into the [[Church of Vem]], where he quickly climbed the ranks before being stuck waiting for a position to open in which he could lead a flock in the worship of beauty. During this time of gainful employment, Fadel lived in his own apartment abutting the warehouse district on the river.
+Muhib Fadel was born to Ashba and Rion Fadel 768 years after the Dragon's rampage. The Fadels shared a shabby apartment in [[The Stain]] with four other families. From an early age, Fadel showed an unwillingness to bow to authority, instead preferring to use his quick wit and occasional displays of violence to get what he wanted. Without attending seminary school, Fadel talked his way into the [[Church of Vem]], where he quickly climbed the ranks before being stuck waiting for a position to open in which he could lead a flock in the worship of beauty. During this time of gainful employment, Fadel lived in his own apartment abutting the warehouse district on the river.
 
 ## Sight of Vem
 On the night of a [Summoning of Vem](Church-of-Vem), Fadel broke taboo and gazed upon Their form. All in attendance that night recall "an immediate chill coming over the room" and "Muhib's screams of terror, followed by weeping, followed by stony silence as he was carried from the circle". Fadel's place at the circle was taken by Bryll, but the ritual had been corrupted. Vem was never summoned to this plane again, unless some accounts of [The Glibtar](Glibtar) are to be believed.
