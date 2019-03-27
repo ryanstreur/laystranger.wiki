@@ -1,4 +1,4 @@
-**Fifth Watcher Ebo** loves meetings.
+**Fifth Watcher Ebo** loved meetings.
 
 ## Background
 Ebo was the fifth-highest ranking member of the order of Watchers, an organization dedicated towards maintaining control over the [Glowing Man](https://github.com/ryanstreur/laystranger/wiki/Glowing-Man) through constant supervision.  Ebo was killed by a poisonous gas used by Grekel during Lay Stranger's attack on their compound in order to procure Star Iron.
