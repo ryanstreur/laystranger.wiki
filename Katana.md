@@ -21,11 +21,11 @@
 | Ancestry                               | Imperial                                                        |
 | Employment Before Lay Stranger         | The Blades                                                      |
 | Notable Allies as Katana               | Corkus, Lay Stranger, The Blades                                |
-| Notable Adversaries as Katana          | Corkus, Lay Stranger, The Dragon                                |
-| Notable Allies as Right Hand of God    | The Blades, Boss Luca, Kovan Rioters                            |
+| Notable Adversaries as Katana          | Corkus, Lay Stranger                                            |
+| Notable Allies as Right Hand of God    | The Blades, Boss Luka, Kovan Rioters                            |
 | Notable Adversaries as Right Hand      | The Orcish Kovan Assualt Force, The Human Empire                |
 | Accomplishments of Note                | The Sacking of Kova                                             |
-| Current Whereabouts                    | Kova                                                            |
+| Current Whereabouts                    | Kova, if alive                                                  |
 
 # Biography
 
