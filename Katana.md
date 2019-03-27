@@ -11,7 +11,7 @@
 **Katana** was a member of the mercenary gang [The Blades](https://github.com/ryanstreur/laystranger/wiki/The_Blades), a member of Lay Stranger, and later became The Right Hand of God.  She gained her namesake for the katana that she carried and used in battle, wither her original birth name being unknown.  During her time in The Blades she acted as a rival to Corkus, eventually losing her right arm to him, and taking his place in Lay Strangers on his departure.  Upon joining the group, she was given a new arm severed from an imprisoned angel, and declared herself the Right Hand of God.
 
 # Quick Facts
-| Muhib Fadel                            |                                                                 |
+| Katana                                 |                                                                 |
 | -------------------------------------- | --------------------------------------------------------------- |
 | Born                                   | 765                                                             |
 | Died                                   | Presumed Alive                                                  |
