@@ -4,7 +4,7 @@
 ***
 
 
-| Muhib Fadel                            |                                                                 |
+| Æthelthryth                            |                                                                 |
 | -------------------------------------- | --------------------------------------------------------------- |
 | Born                                   | 17 Talwar 764, or 15 Ginung 764 by the Sorissean Calendar       |
 | Died                                   | Alive                                                           |
