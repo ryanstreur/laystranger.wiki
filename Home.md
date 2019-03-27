@@ -15,7 +15,7 @@ This is a space to record, elaborate, and enjoy an excellent tabletop RPG settin
 * Clean Grekel
 * [Corkus the Low](https://github.com/ryanstreur/laystranger/wiki/Corkus-The-Low)
 * [Deborah Hyrie](https://github.com/ryanstreur/laystranger/wiki/Deborah-Hyrie)
-* Katana, the Right Hand of God
+* [Katana, or, the Right Hand of God](Katana)
 * [[Muhib Fadel]]
 
 ### Kovan NPCs of Note
