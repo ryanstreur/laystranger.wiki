@@ -3,7 +3,7 @@
 > -- Muhib, to Bryll, on The Glibtar
 ***
 
-**Muhib Fadel** was a founding member of Lay Stranger, and remained active in the group until [The Glibtar](Glibtar). He was a follower of the [[Church of Vem]], and is implicated in Vem's disappearance. Fadel was responsible for maintaining the Strangers' connections to purveyors of stupor, as well as protection from and involvement with supernatural and occult entities later in the group's active years. He is either alive in a mild home in Sarda or dead.
+**Muhib Fadel** was a founding member of [[Lay Stranger]], and remained active in the group until [The Glibtar](Glibtar). He was a follower of the [[Church of Vem]], and is implicated in Vem's disappearance. Fadel was responsible for maintaining the Strangers' connections to purveyors of stupor, as well as protection from and involvement with supernatural and occult entities later in the group's active years. He is either alive in a mild home in Sarda or dead.
 
 # Quick Facts
 | Muhib Fadel                            |                                                                 |
