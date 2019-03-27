@@ -48,7 +48,7 @@ This is a space to record, elaborate, and enjoy an excellent tabletop RPG settin
 * The Broken Oar
 * Church of the Glowing Man
 * Patchcoat Gang
-* The Right Hand of God
+* [The Right Hand of God](https://github.com/ryanstreur/laystranger/wiki/Katana#ascension-to-right-hand-of-god)
 
 ## Systems
 
