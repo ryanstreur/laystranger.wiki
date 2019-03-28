@@ -24,7 +24,7 @@
 ## In Service of Sorisse
 Æthelthryth became a knight as young adult, quickly gaining a reputation for her strict adherence to her Sorissean vows and unwavering resolution towards whatever task she was given and becoming one of the more prominent and respected knights, especially considering her young age.  She was known as the "Young Boar" for an incident close to the start of her knightship where she spent a period of 24 hours chasing down a boar that had escaped her hunting party.
 
-##Theories on Exile
+## Theories on Exile
 There are three major accounts of Æthelthryth's exile from Sorisse:
 * Rudy Dillard posits that Æthelthryth lead an unsuccessful revolt after peace was already signed by the Sorissean government.  In this version, she is hailed as a tragic rebel hero.
 * One popular rumor claims that the Human Empire wanted to make an example of the Sorissean old guard and prove their dominance by exiling one of their prominent figureheads.  Thus, Æthelthryth was supposedly chosen at random as someone who was well known and respected but not extremely popular.  Another variant of this rumor claims that the Emperor personally requested Æthelthryth's exile for unknown reasons.
