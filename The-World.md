@@ -17,8 +17,7 @@
 | Lay Stranger              | Vanished                             |
 | Broken Oar                | Disbanded                            |
 | Patchcoat Gang            | Weakened, still active               |
-| Broken Oar                | Disbanded                            |
-| Red House                 | Unknown                              |
+| Red House                 | Unknown, most likely destroyed       |
 | Church of the Glowing Man | All watchers deceased, Man escaped   |
 | Gray Circle               | Vanished                             |
 | Caravan                   | Significantly weakened               |
@@ -26,4 +25,4 @@
 | University of Kova        | Weakened                             |
 | Right Hand of God         | Actively struggling for fate of Kova |
 | Kovan Police              | Actively struggling for fate of Kova |
-| Boss Luca                 | In hiding?                           |
+| Boss Luka                 | Allied with Right Hand of God        |
