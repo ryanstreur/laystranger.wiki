@@ -19,7 +19,7 @@
 | Accomplishments of Note                | Involvement in the fall of Free Sorisse                         |
 | Current Whereabouts                    | Wandering Gorova                                                |
 
-#Biography
+# Biography
 
 ## In Service of Sorisse
 Æthelthryth became a knight as young adult, quickly gaining a reputation for her strict adherence to her Sorissean vows and unwavering resolution towards whatever task she was given and becoming one of the more prominent and respected knights, especially considering her young age.  She was known as the "Young Boar" for an incident close to the start of her knightship where she spent a period of 24 hours chasing down a boar that had escaped her hunting party.
