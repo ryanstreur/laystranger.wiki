@@ -30,4 +30,5 @@ There are three major accounts of Æthelthryth's exile from Sorisse:
 * One popular rumor claims that the Human Empire wanted to make an example of the Sorissean old guard and prove their dominance by exiling one of their prominent figureheads.  Thus, Æthelthryth was supposedly chosen at random as someone who was well known and respected but not extremely popular.  Another variant of this rumor claims that the Emperor personally requested Æthelthryth's exile for unknown reasons.
 * Another account claims that Æthelthryth, during the siege of Sorisse, killed several other Sorissean knights in order to break the siege and expedite the surrender of the city, either to lessen the suffering of its people or in order to acquire some sort of personal gain.  However she was still exiled after the Empire took control of the city, so either they refused her demands, or the story is apocryphal.
 
-
+## Exile in Gorova
+Æthelthryth has spent her time since her exile traveling around Gorova, especially the less populated regions.  This has given her a great knowledge of regional flora and fauna, as well as Gorovan roads and hidden pathways. She was last seen near Briarhaven, heading north.
