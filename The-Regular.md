@@ -1,6 +1,6 @@
 >"Oh, wow, you REALLY shouldn't do that!"
 
-#Involvement with Lay Stranger
+# Involvement with Lay Stranger
 The Regular spent his youth in and out of the crime world, working mostly as an expert locksmith.  When he met his wife Charlotte and they decided to have kids, he left the dangerous life for a modest one.  Over the years, The Regular held down a myriad of odd jobs for short periods of time. 
 
 Unfortunately, living in The Stacks, those jobs were more often than not proved shady with respect to the law.  Being a morally-minded citizen, he would find himself suddenly unemployed when he refused to do reprehensible tasks.
