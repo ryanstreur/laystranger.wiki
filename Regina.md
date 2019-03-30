@@ -2,6 +2,19 @@
 
 Regina is a Sparda-born fighter.  A city girl by nature, the wild continent has toughened her to the point of mercilessness.
 
+
+# Quick Facts
+| Regina                        |                                                     |
+| -------------------------------------- | --------------------------------------------------- |
+| Born                                   | 23 Plush 748                                        |
+| Mother                                 | Charlotte                          |
+| Father                                 | [The Regular](The-Regular)                                     |                                  
+| Brothers                         | Robbert, Rick, Branson                                                                                       |
+| Education Before Wandering Gorova     | Hetherwenning's Academy for Mild Youth        |
+| Notable Adversaries                    | Saber                     |
+| Notable Prizes              | Sword of the Dragonslayers               |
+| Current Whereabouts                    | Abandoned Elven City, North of Briarhaven           |
+
 ## Origin Story
 
 The Regular is descended from the dragon slayers.  But it's not something he knew until well into his forties and, the way he sees it, it only wrought misery on his household.  In Sarda, after many romantic gestures and finally landing a steady job with no connection to the crime world, he convinced Charlotte to let him back into her life and they did everything they could to sustain normalcy.  They strictly banned their kids from fighting and pretended like life didn't begin before moving to Sarda.  And they especially never mentioned the lineage of the dragon slayer.
