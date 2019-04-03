@@ -15,8 +15,6 @@
 
 Sorisse, according to legend, was founded 200 years prior to the death of the Dragon.  Originally it was two separate settlements, one elven and one human, on opposite sides of the river.  As both towns grew, trade and travel between the two increased.  Eventually the two towns merged and adopted the original Elven settlement's name, Soriz, but with modified pronunciation to suit the Human tongue.  
 
-Ancient Sorisse is most well known for it's long lineage of Epic Heroes- Dalr the Undaunted, Old Knight Edita, and Hruth Ironbeard.  Tales of these three figures in particular are very known among Sorisseans, and new tales appear every few years, with old ones changing in details.  Gorovan scholars universally decry these tales as apocryphal, as these accounts are often self-contradictory.  One such tale involving Old Knight Edita mentions her as a founding member of Sorisse, but also battling the dragon and living long thereafter, putting her total lifespan at far over 300 years. 
-
 The Dragon attack left the city on the brink of ruin.  No buildings remain from pre-dragon times.  After the death of the Dragon the Sorrisean Order of Knights was formed in order to have an elite guard to protect the city from another such attack.  Although the role of the knights has changed over time, the order still exists today as a protectorate to Sorisse.
 
 The Human Empire arrived in 785, laying siege to the city for over nineteen months before it finally fell.  Upon its conquest the Empire deposed of the current government and implemented colonial oversight.  
