@@ -22,10 +22,10 @@
 | Current Whereabouts                    | Sarda                                                           |
 
 ## Background
-Corkus grew up on the streets of Kova, having to perform violent and illegal acts from a very young age.  Growing up in such a hostile environment gave Corkus a somewhat indifferent view toward violence, being willing to harm or even kill others, but usually avoiding it if only to make his job easier.  Before being hired as a bouncer for Lay Stranger, Corkus worked odd jobs that usually involving violence toward civilians.  He garnered a reputation for using shrewd but dishonorable tactics, earning him the epithet: "The Low".
+Corkus grew up on the streets of Kova, having to perform violent and illegal acts from a very young age.  Growing up in such a hostile environment gave Corkus a somewhat indifferent view toward violence, being willing to harm or even kill others, but usually avoiding it if only to make his job easier.  Before being hired as a bouncer for Lay Stranger, Corkus worked odd jobs that usually involving violence toward civilians.  He garnered a reputation for using shrewd but dishonorable tactics, earning him the epithet: "The Low".  During this time Corkus found and adopted three unrelated street urchin children off the street, naming them Twig, Brick, and Egg.
 
 ## Career with Lay Strangers
-_coming later_
+
 
 ## Retirement from Lay Strangers
-Upon retirement from Lay Strangers, Corkus worked as a dockworker on the river until receiving the message from Grekel alluding to the approaching [Glibtar](https://github.com/ryanstreur/laystranger/wiki/Glibtar).  Corkus left with his family, [[Muhib Fadel]], [The Regular](https://github.com/ryanstreur/laystranger/wiki/the_regular), and [Karl Jansen](https://github.com/ryanstreur/laystranger/wiki/d'borah_hyrie).  They fled to Sarda and Corkus set up a stand selling [Gutter Snacks](https://github.com/ryanstreur/laystranger/wiki/gutter_snacks), to middling success.
+Upon retirement from Lay Strangers, Corkus worked as a dockworker on the river until receiving a message from Grekel alluding to the approaching [Glibtar](https://github.com/ryanstreur/laystranger/wiki/Glibtar).  Corkus left with his family, [Muhib Fadel](https://github.com/ryanstreur/laystranger/wiki/Muhib-Fadel), [The Regular](https://github.com/ryanstreur/laystranger/wiki/The-Regular), and [Karl Jansen](https://github.com/ryanstreur/laystranger/wiki/Deborah-Hyrie).  They fled to Sarda and Corkus set up a stand selling [Gutter Snacks](https://github.com/ryanstreur/laystranger/wiki/Gutter-Snacks), to middling success.
