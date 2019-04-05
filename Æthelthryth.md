@@ -1,4 +1,4 @@
->"As we say in Sorisse: 'That's so metal!'"
+>_"As we say in Sorisse: 'That's so metal!'"_
 >
 > -- Æthelthryth, using Sorissean slang.
 ***
