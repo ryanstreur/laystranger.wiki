@@ -21,21 +21,19 @@ The Human Empire arrived in 785, laying siege to the city for over nineteen mont
 
 ## Economy
 
-As a port town, Sorisse acquires most its wealth through trade.  However it is also famous for its high quality dyes.  These dyes are known for their brightness and vibrancy and are said to never fade with time.  They are created with special minerals and wildlife found only in the ocean by Sorisse.  As such, they are valued the world over as a sign of wealth.
+As a port town, Sorisse acquires most its wealth through trade.  However it is also famous for its high quality dyes.  These dyes are known for their brightness and vibrancy and are said to never fade with time.  They are created with special minerals and wildlife found only in the ocean by Sorisse.  As such, they are valued the world over.
 
 ## Climate
 
-Sorisse is located close to the equator and has long, warm days.  Sorissean summers are known for their hot days but comfortably warm nights.  Sorrisean winters are still warm but usually very wet, with the majority of rainfall happening this time of year.
+Sorisse is located close to the equator and has long, warm days.  Sorissean summers are known for their hot days but comfortably warm nights.  Sorrisean winters are warm, humid, and very wet, with the majority of rainfall happening this time of year.
 
 ## Religion
 
-The majority of Sorisseans practice a religion of unknown origin.  They believe that the gods have died, and emphasize a solidarity amongst the remainder of living things.  Notably, they believe that the supernatural does still exist, but in the form of demons or dark spirits, although most of these forces do not worry themselves in mortal matters unless disturbed.
+The majority of Sorisseans practice a religion of unknown origin.  They believe that the gods have died, and emphasize a solidarity amongst the remainder of living things.  Notably, they believe that the supernatural does still exist, but in the form of demons or dark spirits, although they believe most of these forces do not worry themselves in mortal matters unless disturbed.  Temples and places of worship do not exist, but small shrines or holy markers are not unheard of.  Practice of this religion is rare outside of Sorisse.
 
 ## Architecture
 
-Due to the year-long heat, almost all markets in Sorisse are open air.  Streets are packed with vendors and street food, and houses are very short (rarely more than one story tall) and thus have to be packed very close together with very little space.
-
-
+Due to the year-long heat, almost all markets in Sorisse are open air.  Streets are packed with vendors, street food, and foot traffic.  Sorissean houses are easily identifiable because they are short (rarely more than one story tall), small, tightly packed, and prioritize good ventilation.
 
 
 
