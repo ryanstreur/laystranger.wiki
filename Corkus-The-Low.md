@@ -1,4 +1,4 @@
-> _Here's your katana back.  I never wanted it anyway._
+> _"Here's your katana back.  I never wanted it anyway."_
 >
 > --Corkus, to Katana
 ***
