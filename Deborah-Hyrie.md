@@ -1,6 +1,6 @@
 > _"Locking me up in prison will result in nothing more than a blown-up prison."_
 >
-> --Deborah Hyrie to Jenna
+> --Deborah Hyrie to Jennah
 ***
 
 **Deborah Hyrie** was a mild-mannered young elf.  Formerly an accountant for Rolan Wott, Deborah came to popularity by the name Blondo when he joined the [Lay Stranger](https://github.com/ryanstreur/laystranger/wiki/Lay-Stranger) crew.
