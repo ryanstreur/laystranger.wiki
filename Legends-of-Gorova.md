@@ -12,5 +12,5 @@ Spargo receives an ominous letter summoning him to Briarhaven. Spargo and Æthel
 **The gang fake kidnaps Briarhaven's governor's sister and heads for Sarda.**
 After Regina leads Saber on a wild folma chase through the city, Rudy has a  prolonged conversation with the governor, and Spargo makes friends with Sybil, the governor's sister.  Attempting to make amends, everyone attends a dinner that ends abruptly when Rudy rouses the police commanders to the point that they punch Spargo in the face.  That night, the gang enacts a false kidnapping of Sybil.  Æthylthryth and Regina escape through the front gate of the town, while Spargo, Rudy and Sybil make their way out through a system of old caves.  In the caves, Sybil convenes with a demonic force that Spargo banishes.
 
-# Episode 4
+# Episode 4: Headless Horseman
 **The gang does what it takes to meet back up at the TITS.**  Spargo has a talk with his god, Tybern, who appears to him as two people.  Æthylthryth and Regina do battle with Saber's horsemen as they attempt to outrun them.  Regina decapitates a dude, but takes plenty of damage in the process.  Æthylthryth guides them to a safe place in the swamp to rest for the night.
