@@ -1,6 +1,6 @@
-> "Did they give thumbs-up once they'd finished torturing, too?"
->
-> "If the torturing went well!"
+> "You did an exorcism!"
+> 
+> "I do what I can."
 ***
 
 **Spargo Fellwith** is a Gortic Human, and First Scion of Tibern. After building a stable alliance between marauding bandits and pirates and the residents of Gort, Fellwith headed North for warmer climes and to build similar alliances elsewhere.
