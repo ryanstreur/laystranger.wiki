@@ -3,7 +3,7 @@
 > "If the torturing went well!"
 ***
 
-**Spargo Fellwith** is a Gortic Human, and First Scion of Annon. After building a stable alliance between marauding bandits and pirates and the residents of Gort, Fellwith headed North for warmer climes and to build similar alliances elsewhere.
+**Spargo Fellwith** is a Gortic Human, and First Scion of Tibern. After building a stable alliance between marauding bandits and pirates and the residents of Gort, Fellwith headed North for warmer climes and to build similar alliances elsewhere.
 
 # Quick Facts
 | Spargo Fellwith                        |                                                     |
