@@ -14,6 +14,7 @@ Regina is a Sparda-born fighter.  A city girl by nature, the wild continent has 
 | Notable Adversaries                    | Saber                     |
 | Notable Prizes              | Sword of the Dragonslayers               |
 | Current Whereabouts                    | Abandoned Elven City, North of Briarhaven           |
+| Dudes Decapitated                | 1     |
 
 ## Origin Story
 
