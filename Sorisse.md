@@ -13,9 +13,9 @@
 
 ## History 
 
-Sorisse, according to legend, was founded 200 years prior to the death of the Dragon.  Originally it was two separate settlements, one elven and one human, on opposite sides of the river.  As both towns grew, trade and travel between the two increased.  Eventually the two towns merged and adopted the original Elven settlement's name, Soriz, but with modified pronunciation to suit the Human tongue.  
+Sorisse, according to legend, was founded 200 years prior to the formation of the Empire.  Originally it was two separate settlements, one elven and one human, on opposite sides of the river.  As both towns grew, trade and travel between the two increased.  Eventually the two towns merged and adopted the original Elven settlement's name, Soriz, but with modified pronunciation to suit the Human tongue.  
 
-The Dragon attack left the city on the brink of ruin.  No buildings remain from pre-dragon times.  After the death of the Dragon the Sorrisean Order of Knights was formed in order to have an elite guard to protect the city from another such attack.  Although the role of the knights has changed over time, the order still exists today as a protectorate to Sorisse.
+The Dragon attack left the city on the brink of ruin.  Very few buildings remain from pre-dragon times.  After the death of the Dragon the role of the Sorrisean Order of Knights was greatly expanded in order to have an elite guard to protect the city from another such attack.  It had existed before then, but as a small autonomous group.  Although the role of the knights has changed over time, the order still exists today as a protectorate to Sorisse.
 
 The Human Empire arrived in 785, laying siege to the city for over nineteen months before it finally fell.  Upon its conquest the Empire deposed of the current government and implemented colonial oversight.  
 
