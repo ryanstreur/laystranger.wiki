@@ -1,1 +1,1 @@
-Born in 0.
+Ascended the throne of the Empire at year 0.
