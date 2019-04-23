@@ -16,4 +16,4 @@ After Regina leads Saber on a wild folma chase through the city, Rudy has a  pro
 **The gang continues its journey to meet back up at the Tree in the Swamp.**  Æthylthryth and Regina do battle with Saber's horsemen as they attempt to outrun them.  Regina decapitates a dude, but takes plenty of damage in the process.  Æthylthryth guides them to a safe place in the swamp to rest for the night.  They wake and have to cut a gator in half to scare Saber's soldiers off their backs and allow Regina and Æthylthryth to get to the Tree in the Swamp. Meanwhile, Spargo has a talk with his god, Tibern, who appears to him as two people. Sybil's package is revealed to be a mask "weaved" from porcelain, which her sister is hell-bent on acquiring. Spargo, Rudy, and Sybil barely make it out of the lost city with their lives, but lose a piece of the mask in the process.
 
 # Episode 5: ####
-**The gang decides to circumnavigate the Great Morass to the west.**  They come across the fishing town, Kryl, on the shores of Silk Lake.
+**The gang decides to circumnavigate the Great Morass to the west.**  They come across the fishing town, Kryl, on the shores of the Silken Lake.
