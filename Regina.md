@@ -13,7 +13,7 @@ Regina is a Sparda-born fighter.  A city girl by nature, the wild continent has 
 | Born                                   | 23 Pluodh 748                                        |
 | Mother                                 | Charlotte                          |
 | Father                                 | [The Regular](The-Regular)                                     |                                  
-| Brothers                         | Robbert, Rick, Branson                                                                                       |
+| Siblings                         | Robbert, Sansa, Rick, Branson                                                                                       |
 | Education Before Wandering Gorova     | Hetherwenning's Academy for Mild Youth        |
 | Notable Adversaries                    | Saber                     |
 | Notable Prizes              | Sword of the Dragonslayers               |
