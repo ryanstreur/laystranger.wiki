@@ -38,6 +38,7 @@ This is a space to record, elaborate, and enjoy an excellent tabletop RPG settin
 
 ### Gorovan NPCs of Note
 
+* [Immortal Human Emperor](https://github.com/ryanstreur/laystranger/wiki/Immortal-Human-Emperor)
 * Saber
 * Sybil
 
