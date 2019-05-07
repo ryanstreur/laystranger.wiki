@@ -17,3 +17,6 @@ After Regina leads Saber on a wild folma chase through the city, Rudy has a  pro
 
 # Episode 5: Kryl-ing Me Softly with Your Stiletto
 **The gang decides to circumnavigate the Great Morass to the west.**  They come across the fishing town, Kryl, on the shores of the Silken Lake.  Stiletto, Commander of the Fifth Phalanx of the Right Hand of God, is holding the village of Kryl captive.  Spargo and Regina challenge Stiletto to a double-duel while Rudy, Æthelthryth, and Sybil sneak into the village to free and arm some of the captives.  After Regina dis-arms Oxcart Johnson, Stiletto flees and Spargo does such a show of strength that the soldiers all desert.  Rudy unlocks the captive villagers, who form an angry mob that brutally murders any remaining soldiers.  In exchange for a precious hand-carved figurine, the village leader, Ella, agrees to boat the gang up to Sarda.
+
+#Episode 6: Julius Manzo
+**The gang warns Sarda about RHoG's impending attack.***  This is
