@@ -3,7 +3,7 @@
 > "I do what I can."
 ***
 
-**Spargo Fellwith** is a Gortic Human, and First Scion of Tibern. After building a stable alliance between marauding bandits and pirates and the residents of Gort, Fellwith headed North for warmer climes and to build similar alliances elsewhere.
+**Spargo Fellwith** was a Gortic Human, and First Scion of Tibern. After building a stable alliance between marauding bandits and pirates and the residents of Gort, Fellwith headed North for warmer climes and to build similar alliances elsewhere. He died liberating Briarhaven from the Right Hand of God.
 
 # Quick Facts
 | Spargo Fellwith                        |                                                     |
