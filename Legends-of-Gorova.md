@@ -25,3 +25,6 @@ After Regina leads Saber on a wild folma chase through the city, Rudy has a  pro
 The gang reconnects with Spargo and thinks about what to do with so few troops.  Regina admits to knowing someone, Karl Jansen, who might know Ludo Blott, and that Ludo might be able to help leverage a better deal with the General.  Karl sets them up with a meeting with Ludo, telling them that Ludo won't care about talking to Souvina, but that he might lend mercenaries if there's a profit to be had.  Spargo, Rudy and Regina meet with Ludo, and it goes well.  Regina and Ludo hit it off, he admits to knowing her dad, and he promises a group of thugs when Æthylthryth tells him that a priceless, ancient Elven table exists buried in the hills of Briarhaven.
 
 Rudy visits his old publisher, Jack Gibbard, and tells him that there's a juicy story about Briarhaven.  On his way back to the gang, Rudy is jumped by thugs.  He runs away, gets cornered, and kills one of the pursuing men.  He spends the night apart from the group.
+
+# Episode 7: It's Like 4:20
+**The gang___**  While Spargo spends the wee hours bundling trash for the garbage collectors, Rudy wakes up in a stranger's home and sneaks his way back to the hotel.  
