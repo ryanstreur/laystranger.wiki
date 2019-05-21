@@ -27,4 +27,6 @@ The gang reconnects with Spargo and thinks about what to do with so few troops. 
 Rudy visits his old publisher, Jack Gibbard, and tells him that there's a juicy story about Briarhaven.  On his way back to the gang, Rudy is jumped by thugs.  He runs away, gets cornered, and kills one of the pursuing men.  He spends the night apart from the group.
 
 # Episode 7: It's Like 4:20
-**The gang___**  While Spargo spends the wee hours bundling trash for the garbage collectors, Rudy wakes up in a stranger's home and sneaks his way back to the hotel.  
+**The gang___**  While Spargo spends the wee hours bundling trash for the garbage collectors, Rudy wakes up in a stranger's home and sneaks his way back to the hotel.
+
+Both the militiamen and Ludo's thugs approach Regina with questions about why Rudy Dillard is among their ranks and not dead.
