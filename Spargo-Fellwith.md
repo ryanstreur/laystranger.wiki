@@ -9,13 +9,13 @@
 | Spargo Fellwith                        |                                                     |
 | -------------------------------------- | --------------------------------------------------- |
 | Born                                   | 18 Varch 772                                        |
+| Died                                   | 15 Pluodh 817                                       |
 | Mother                                 | Sarah Fellwith née Chacoin                          |
 | Father                                 | Vassar Fellwith                                     |
 | Family                                 | Brother: Ferren Fellwith                            |
 | Employment Before Wandering Gorova     | Farm Hand, Militia Captain, Truce Negotiator        |
-| Notable Adversaries                    | Gerald Vineweave, Mayor of Gort                     |
-| Accomplishments of Note                | Construction of Eastern Gorovan Peace               |
-| Current Whereabouts                    | Abandoned Elven City, North of Briarhaven           |
+| Notable Adversaries                    | Gerald Vineweave, Mayor of Gort, [[Katana]]         |
+| Accomplishments of Note                | Construction of Eastern Gorovan Peace, bested the Right Hand of God |
 
 # Biography
 ## Early life
@@ -26,4 +26,4 @@ The bandits initially rejected this truce, thinking it a trap. However, with tim
 ## Briarhaven
 Fellwith traveled North and was waylaid by a wild beast he was unfamiliar with. He was rescued by [[Æthelthryth]], who agreed to travel with him for a time. The pair were offered a job delivering a letter to the Governor of Briarhaven, which they accepted. On the road they met [[Regina]] and [[Rudy Dillard]], and the four journeyed to the village. It had been much transformed into a military fort by the Fourth Distal Phalanx (an element of the [Right Hand of God](Katana#ascension-to-right-hand-of-god)).
 
-Fellwith made contact with the Governor's sister, Sybil, who had been rumored to be sympathetic to the villagers' position. The four escaped Briarhaven with Sybil (pretending to capture her) into an abandoned elven city occupied by an otherworldly presence.
+Fellwith made contact with the Governor's sister, Sybil, who had been rumored to be sympathetic to the villagers' position. The four escaped Briarhaven with Sybil (pretending to capture her) into an abandoned elven city occupied by an otherworldly presence. Fellwith escorted his charges to the Tree in the Swamp, from where the group continued to Sarda. Fellwith led the charge back into Briarhaven and carved a path to the town center, where he faced off against the Right Hand of God. After she was nearly defeated in battle, she escaped through a portal to places unknown, leaving behind her leg. Fellwith called upon the power granted to him by Tibern to revive Regina, and promptly died.
