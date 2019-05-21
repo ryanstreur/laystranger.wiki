@@ -29,4 +29,4 @@ Rudy visits his old publisher, Jack Gibbard, and tells him that there's a juicy 
 # Episode 7: It's Like 4:20
 **The gang___**  While Spargo spends the wee hours bundling trash for the garbage collectors, Rudy wakes up in a stranger's home and sneaks his way back to the hotel.
 
-Both the militiamen and Ludo's thugs approach Regina with questions about why Rudy Dillard is among their ranks and not dead.
+First the militiamen and then Ludo's thugs approach Regina with questions about why Rudy Dillard is among their ranks and not dead.  She confides this to Æthylthryth and Rudy.
