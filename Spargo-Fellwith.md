@@ -14,7 +14,7 @@
 | Father                                 | Steve Fellwith                                     |
 | Sister                                 | Glethum Fellwith                            |
 | Employment Before Wandering Gorova     | Farm Hand, Militia Captain, Truce Negotiator        |
-| Notable Adversaries                    | Gerald Vineweave, Mayor of Gort, [[Katana]]         |
+| Notable Adversaries                    | Gerald Vineweave, The Old Families of Gort, [[Katana]]         |
 | Accomplishments of Note                | Construction of Eastern Gorovan Peace, bested the Right Hand of God |
 
 # Biography
