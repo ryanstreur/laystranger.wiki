@@ -38,4 +38,4 @@ Spargo walks blithely into battle while Regina fights at the front of her forces
 Seeing this, Spargo charges the Right Hand and takes swing after swing, driving the Right Hand into a portal and severing her leg. Spargo rushes to Regina's side and revives her, at the cost of his own life.
 
 # Episode 8: Spargo Fellwithout; Phoebe Say "Hi!"
-**The gang goes to Gort to bring Spargo's remains home.**  Drunk on [Gort Port](https://github.com/ryanstreur/laystranger/wiki/Gort-Port), the whole town mourns the loss of Spargo in true Gort fashion.
+**The gang goes to Gort to bring Spargo's remains home.**  Æthyl, Rudy, and Regina meet up with Spargo's family and tell them that he died due to injuries sustained while battling the Right Hand of God.  Drunk on [Gort Port](https://github.com/ryanstreur/laystranger/wiki/Gort-Port), the whole town mourns the loss of Spargo in true Gort fashion, with anecdotes of his life and a bountiful feast.
