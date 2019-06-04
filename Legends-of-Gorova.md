@@ -36,3 +36,6 @@ Things immediately go wrong when Rudy is confronted by Glibtar Jenny for the loc
 Spargo walks blithely into battle while Regina fights at the front of her forces, under Æthylthryth's command. The group fights their way to the town center, where Spargo defeats the two Right Hand forces holding the Briarhaven Villagers hostage. As Spargo regroups with his friends, the Mayor's Manor ignites, and the Right Hand of God emerges. Regina, having already sustained significant wounds from the fighting and inwardly shaken by the presence of a semi-godly being, taunts the Right Hand of God. The Right Hand runs her through with both of her swords. Regina takes a dying swing, which connects, and then she dies. Æthylthryth sounds the retreat, knowing that her forces are no match for the Right Hand.
 
 Seeing this, Spargo charges the Right Hand and takes swing after swing, driving the Right Hand into a portal and severing her leg. Spargo rushes to Regina's side and revives her, at the cost of his own life.
+
+# Episode 8: Spargo Fellwithout; Phoebe Say "Hi!"
+**The gang goes to Gort to bring Spargo's remains home.**
