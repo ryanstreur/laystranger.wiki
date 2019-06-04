@@ -10,9 +10,9 @@
 | -------------------------------------- | --------------------------------------------------- |
 | Born                                   | 18 Varch 772                                        |
 | Died                                   | 15 Pluodh 817                                       |
-| Mother                                 | Sarah Fellwith née Chacoin                          |
-| Father                                 | Vassar Fellwith                                     |
-| Family                                 | Brother: Ferren Fellwith                            |
+| Mother                                 | Lisa Fellwith née Chacoin                          |
+| Father                                 | Steve Fellwith                                     |
+| Family                                 | Sister: Glethum Fellwith                            |
 | Employment Before Wandering Gorova     | Farm Hand, Militia Captain, Truce Negotiator        |
 | Notable Adversaries                    | Gerald Vineweave, Mayor of Gort, [[Katana]]         |
 | Accomplishments of Note                | Construction of Eastern Gorovan Peace, bested the Right Hand of God |
