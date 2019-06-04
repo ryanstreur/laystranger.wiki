@@ -12,7 +12,7 @@
 | Died                                   | 15 Pluodh 817                                       |
 | Mother                                 | Lisa Fellwith née Chacoin                          |
 | Father                                 | Steve Fellwith                                     |
-| Family                                 | Sister: Glethum Fellwith                            |
+| Sister                                 | Glethum Fellwith                            |
 | Employment Before Wandering Gorova     | Farm Hand, Militia Captain, Truce Negotiator        |
 | Notable Adversaries                    | Gerald Vineweave, Mayor of Gort, [[Katana]]         |
 | Accomplishments of Note                | Construction of Eastern Gorovan Peace, bested the Right Hand of God |
