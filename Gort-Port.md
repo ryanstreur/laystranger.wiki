@@ -1,0 +1,1 @@
+Known all around the seas of Gorova, Gort Port is the signature drink of the town Gort.  Stronger than most traditional liquors, Gort Port plays a role in pirate culture as a measure of one's meddle.
