@@ -42,4 +42,4 @@ Seeing this, Spargo charges the Right Hand and takes swing after swing, driving 
 
 # Episode 9: Waterworld
 
-**The gang explores the NAMEOFBOAT.**
+**The gang explores the Midnight Emissary.**  Æthylthryth is locked in the prison below.  Regina volunteers to do chores.  Rudy ingratiates himself to the crew below deck.  Phoebe
