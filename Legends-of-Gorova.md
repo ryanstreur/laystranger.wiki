@@ -42,4 +42,4 @@ Seeing this, Spargo charges the Right Hand and takes swing after swing, driving 
 
 # Episode 9: Nothing's Free in Waterworld
 
-**The gang explores the Midnight Emissary.**  Æthylthryth is locked in the prison below.  Regina volunteers to do chores.  Rudy ingratiates himself to the crew below deck.  Phoebe
+**The gang explores the Midnight Emissary.**  Æthylthryth is locked in the prison below.  Regina volunteers to do chores.  Rudy ingratiates himself to the crew below deck.  The captain talks into talking tubes.
