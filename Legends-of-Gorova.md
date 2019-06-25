@@ -40,6 +40,6 @@ Seeing this, Spargo charges the Right Hand and takes swing after swing, driving 
 # Episode 8: Spargo Fellwithout; Phoebe Say "Hi!"
 **The gang goes to Gort to bring Spargo's remains home.**  Æthyl, Rudy, and Regina meet up with Spargo's family and tell them that he died due to injuries sustained while battling the Right Hand of God.  Drunk on [Gort Port](https://github.com/ryanstreur/laystranger/wiki/Gort-Port), the whole town mourns the loss of Spargo in true Gort fashion, with anecdotes of his life and a bountiful feast. When the King of the Pirates arrives and offers Rudy a boon, he gets the group (including the self-invited [[Phoebe Say]]) a spot on the Midnight Emissary, headed southeast toward Regina's inexplicable urge.
 
-# Episode 9: Waterworld
+# Episode 9: Nothing's Free in Waterworld
 
 **The gang explores the Midnight Emissary.**  Æthylthryth is locked in the prison below.  Regina volunteers to do chores.  Rudy ingratiates himself to the crew below deck.  Phoebe
