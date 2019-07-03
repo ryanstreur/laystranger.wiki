@@ -8,7 +8,8 @@
 | Phoebe Say                             |                                                     |
 | -------------------------------------- | --------------------------------------------------- |
 | Born                                   | 18 Talwar 794                                       |
-| Notable Prizes                         | A tinker's desk cube, a banner from [The Right Hand of God](Katana) |
+| Notable Prizes                         | A tinker's desk cube                                |
+| Notable Losses                         | A banner from [The Right Hand of God](Katana)       |
 | Failures of Note                       | Failed to recruit the Ice Raiders                   |
 
 # Biography
