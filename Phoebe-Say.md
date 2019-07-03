@@ -1,8 +1,5 @@
-> ...
->
-> ...
->
-> "Well, I'm going to go start a fight. You want in?"
+> You know how much I could have bought with a thousand coin...?
+> -Phoebe Say, just before slamming his head into the deck of the Midnight Emissary
 
 **Phoebe Say** is a young man from the East of Gorova. A minor thief in his early life, he was in charge of preserving the Eastern Gorovan Peace while [[Spargo Fellwith]] adventured. Upon Fellwith's death, Say left Gort to travel with the Legends of Gorova.
 
