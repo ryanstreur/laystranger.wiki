@@ -52,4 +52,6 @@ In daylight, Phoebe and Rudy attempt to take control of a net cannon in order to
 
 Phoebe immediately makes for the deck to use the turret to save his new compatriot, but Æthylthryth wants to take a powder keg to the mess hall first and Rudy won't let her.  Rudy rolls the keg down the stairs and heads up to help Phoebe.  Æthylthryth chases after the keg but is too slow.
 
-Phoebe catches Regina with an expert shot of the net.  When she's pulled in, Phoebe attacks the pirates and the two comrades slay all surrounding baddies.  Meanwhile, Rudy is fucking with the captain.
+Phoebe catches Regina with an expert shot of the net.  When she's pulled in, Phoebe attacks the pirates and the two comrades slay all surrounding baddies.  Meanwhile, Rudy is fucking with Captain Voltaire, who's having the time of his life watching both his men and his ship take a severe beating. Phoebe and Regina manage to make it on a lifeship with 4 deserting pirates, but Æthylthryth and Rudy are too slow and end up captured by Voltaire. The pirate king has taken a liking to Rudy, and offers him safety in exchange for a feature. Æthylthryth gets no such treatment.
+
+Regina and Phoebe come to under the decks of the lifeship, chained together to the mast. They immediately free themselves and dispatch their guard, convincing the three remaining pirates that their choices are work together or die.
