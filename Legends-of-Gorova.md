@@ -43,3 +43,7 @@ Seeing this, Spargo charges the Right Hand and takes swing after swing, driving 
 # Episode 9: Nothing's Free in Waterworld
 
 **The gang explores the Midnight Emissary.**  Æthylthryth is locked in the prison below.  Regina volunteers to do chores.  Rudy ingratiates himself to the crew below deck.  The captain talks into [Talking Tubes](https://github.com/ryanstreur/laystranger/wiki/Talking-Tubes). Phoebe uncovers the pirate king's plot to give the gang to the Right Hand of God in order to preserve the Gortian Peace. He's caught in the act, but just as things start to heat up the ship suddenly slams to a stop above a huge, spherical zone of missing water. The Midnight Emissary has found a dragon egg.
+
+# Episode 10: drrrragon
+
+**The gang sees a dragon.**  In the belly of the ship, Æthylthryth and Regina stand off with Stiletto and his band of RHoG goons.  Stiletto makes a getaway, but the adventurers kill more than half of the thugs before the rest flee.  In daylight, Phoebe and Rudy attempt to take control of a net cannon in order to down the mystical beast.
