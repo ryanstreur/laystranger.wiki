@@ -1,0 +1,1 @@
+On the docks beside the stairs to Second Shot stands a small building with a window from which a gristled man serves Gort Port.  The building's sign reads "1st Shot Bar" on the side facing the water and "3rd Shot Bar" on the side facing the stairs, playing on the commonly held belief that the long walk of the stairs sobers up even the drunkest sailor.
