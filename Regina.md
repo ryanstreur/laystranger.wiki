@@ -15,9 +15,8 @@ Regina is a Sparda-born fighter.  A city girl by nature, the wild continent has 
 | Father                                 | [The Regular](The-Regular)                                     |                                  
 | Siblings                         | Robbert, Sansa, Rick, Branson                                                                                       |
 | Education Before Wandering Gorova     | Hetherwenning's Academy for Mild Youth        |
-| Notable Adversaries                    | Saber (deceased), Stiletto (deceased)                     |
-| Notable Prizes              | Sword of the Dragonslayers               |
-| Current Whereabouts                    | Abandoned Elven City, North of Briarhaven           |
+| Notable Adversaries                    | Saber (deceased), Stiletto (deceased), Right Hand of God                     |
+| Notable Prizes              | Sword of the Dragonslayers, Saber's cavalry saber, Stiletto's stiletto               |
 | Dudes Decapitated                | 3     |
 | Tatoos                | Three rings on her right bicep (one for each ally believed to be lost in combat)     |
 
