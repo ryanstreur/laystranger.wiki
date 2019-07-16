@@ -8,7 +8,7 @@ Regina is a Sparda-born fighter.  A city girl by nature, the wild continent has 
 
 
 # Quick Facts
-| Regina                        |                                                     |
+|                         |                                                     |
 | -------------------------------------- | --------------------------------------------------- |
 | Born                                   | 23 Pluodh 748                                        |
 | Mother                                 | Charlotte                          |
