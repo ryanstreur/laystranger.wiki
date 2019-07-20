@@ -55,3 +55,5 @@ Phoebe immediately makes for the deck to use the turret to save his new compatri
 Phoebe catches Regina with an expert shot of the net.  When she's pulled in, Phoebe attacks the pirates and the two comrades slay all surrounding baddies.  Meanwhile, Rudy is fucking with Captain Voltaire, who's having the time of his life watching both his men and his ship take a severe beating. Phoebe and Regina manage to make it on a lifeship with four deserting pirates, but Æthylthryth and Rudy are too slow and end up captured by Voltaire. The pirate king has taken a liking to Rudy, and offers him safety in exchange for a feature. Æthylthryth gets no such treatment.
 
 Regina and Phoebe come to under the decks of the lifeship, chained together to the mast. They immediately free themselves and dispatch their guard, convincing the three remaining pirates that their choices are work together or die.
+
+# Episode 11: Reunion on the High Seas
