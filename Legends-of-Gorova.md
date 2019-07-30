@@ -57,10 +57,15 @@ Phoebe catches Regina with an expert shot of the net.  When she's pulled in, Pho
 Regina and Phoebe come to under the decks of the lifeship, chained together to the mast. They immediately free themselves and dispatch their guard, convincing the three remaining pirates that their choices are work together or die.
 
 # Episode 11: Reunion on the High Seas
+
 **The gang gets back together.**  Regina saves Matt Downer's life and he is now her ward.
 
 # Episode 12: An Ocean of Red Herrings
+
 **The gang attempts to headfake the RHoG.**  After formulating a plan to tell the RHoG that the party has escaped across the tundra, a ship carrying Longsword, the 2nd Distal Phalanx, arrives and demands to know where the party has gotten to.  Phoebe makes a show of explaining how Æthylthryth, Regina, and Rudy overcame the whole pirate crew and got away.  He hands over a standard of the Right Hand of God along with a map of dragons that includes a dragon on the other side of the tundra.  Longsword makes it clear that Volo Voltaire and Phoebe are to meet with the RHoG in one week's time along the coast.
+
 The party then makes a new plan.  Volo Voltaire will go to the meeting with Phoebe, but on their way, Æthylthryth, Regina and Rudy will jump them to reclaim their lost goods.  When they see RHoG's army approaching, they take Phoebe (and Matt Downer) hostage and flee into the mountains.
+
 Rudy marks his first inroads into romance with Volo Voltaire.
+
 Æthylthryth and Phoebe decide to look past their history in order to work together going forward.
