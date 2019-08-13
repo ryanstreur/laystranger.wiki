@@ -69,3 +69,7 @@ The party then makes a new plan.  Volo Voltaire will go to the meeting with Phoe
 Rudy marks his first inroads into romance with Volo Voltaire.
 
 Æthylthryth and Phoebe decide to look past their history in order to work together going forward.
+
+# Episode 13: God Rewards the Worthy
+
+**The gang arrives in Molo's Rest and dispatch a bunch of zombies that were formerly killed by Phoebe.**
