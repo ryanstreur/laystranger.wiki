@@ -18,7 +18,7 @@ Regina is a Sparda-born fighter.  A city girl by nature, the wild continent has 
 | Notable Adversaries                    | Saber (deceased), Stiletto (deceased), Right Hand of God                     |
 | Notable Prizes              | Sword of the Dragonslayers, Saber's cavalry saber, Stiletto's stiletto               |
 | Dudes Decapitated                | 5     |
-| Tatoos                | Three rings on her right bicep (one for each ally believed to be lost in combat)     |
+| Tatoos                | Three rings on her right bicep (one for each ally believed to be lost in combat: Spargo to RHoG, Rudy and Æthylthryth to Volo Voltaire)     |
 
 ## Origin Story
 
