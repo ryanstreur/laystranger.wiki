@@ -73,3 +73,11 @@ Rudy marks his first inroads into romance with Volo Voltaire.
 # Episode 13: God Rewards the Worthy
 
 **The gang arrives in Molo's Rest and dispatch a bunch of zombies that were formerly killed by Phoebe.**
+
+# Episode 14: How to Kill Your Dragon
+
+**The gang charters a ride to Merreth via huge magic sled dogs but decided instead to go into the dwarven caves.**  In the caves, the party kills a bunch of Voidmen.  In one moment, Rudy got pulled into a void and played a song that pulled the RHoG into the void just before he poofed back into reality.  After the scuffle, Æthylthryth's contact makes himself seen and the party follows him back to his quarters.
+
+# Episode 15:
+
+**The gang.**
