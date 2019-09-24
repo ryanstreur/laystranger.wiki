@@ -78,6 +78,6 @@ Rudy marks his first inroads into romance with Volo Voltaire.
 
 **The gang charters a ride to Merreth via huge magic sled dogs but decide instead to go into the dwarven caves.**  In the caves, the party kills a bunch of Voidmen.  In one moment, Rudy gets pulled into a void and plays a song that pulls the RHoG into the void just before he poofs back into reality.  After the scuffle, Æthylthryth's contact, Stern Kreuger, makes himself seen and the party follows him back to his quarters.
 
-# Episode 15: Hmmmm Whatcha Say?
+# Episode 15: Mm, What'd Ya Say?
 
 **The gang goes deep into the caves in search of arcane knowledge but not all will make it out alive.**  Phoebe dies killing Stern, but the party happens upon Clement Sauvain in the dwarven library in the depths of the cave.
