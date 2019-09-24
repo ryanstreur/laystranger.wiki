@@ -76,8 +76,8 @@ Rudy marks his first inroads into romance with Volo Voltaire.
 
 # Episode 14: How to Kill Your Dragon
 
-**The gang charters a ride to Merreth via huge magic sled dogs but decided instead to go into the dwarven caves.**  In the caves, the party kills a bunch of Voidmen.  In one moment, Rudy got pulled into a void and played a song that pulled the RHoG into the void just before he poofed back into reality.  After the scuffle, Æthylthryth's contact makes himself seen and the party follows him back to his quarters.
+**The gang charters a ride to Merreth via huge magic sled dogs but decide instead to go into the dwarven caves.**  In the caves, the party kills a bunch of Voidmen.  In one moment, Rudy gets pulled into a void and plays a song that pulls the RHoG into the void just before he poofs back into reality.  After the scuffle, Æthylthryth's contact, Stern Kreuger, makes himself seen and the party follows him back to his quarters.
 
 # Episode 15:
 
-**The gang.**
+**The gang goes deep into the caves in search of arcane knowledge but not all will make it out alive.**  Phoebe dies killing Stern.
