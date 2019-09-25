@@ -1,6 +1,6 @@
-> You know how much I could have bought with a thousand coin...?
+> Go on ahead and protect Regina and Rudy, I'll be just fine.
 >
-> -Phoebe Say, just before slamming his head into the deck of the Midnight Emissary
+> -Phoebe Say
 
 **Phoebe Say** was a young man from the East of Gorova. A minor thief in his early life, he was in charge of preserving the Eastern Gorovan Peace while [[Spargo Fellwith]] adventured. Upon Fellwith's death, Say left Gort to travel with the Legends of Gorova. Say died deep below the Dwarven mountains, landing the killing blow against the treacherous Stern Kreuger.
 
