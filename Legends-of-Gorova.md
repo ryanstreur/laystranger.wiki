@@ -80,4 +80,4 @@ Rudy marks his first inroads into romance with Volo Voltaire.
 
 # Episode 15: Mm, What'd Ya Say?
 
-**The gang goes deep into the caves in search of arcane knowledge but not all will make it out alive.**  Phoebe dies killing Stern, but the party happens upon Clement Sauvain in the dwarven library in the depths of the cave.
+**The gang goes deep into the caves in search of arcane knowledge but not all will make it out alive.**  Stern betrays the gang and Phoebe dies killing him, but the party manages to find Stern's notes leading them to the the Dwarven library in the depths of the cave. Unbeknownst to them, Clement Sauvain is already there.
